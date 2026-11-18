@@ -29,6 +29,8 @@ Findings discussed in this README file are presented for informational purposes 
 Recipe, in the order the stream is consumed (`replay.py` does exactly this):
 
 ```python
+import numpy as np
+
 rng = np.random.default_rng(77)
 gender     = np.repeat([1, 2], [250, 350]);                  rng.shuffle(gender)
 grade      = np.repeat([1, 2, 3, 4], 150);                   rng.shuffle(grade)
